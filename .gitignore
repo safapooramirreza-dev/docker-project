@@ -1,1 +1,3 @@
+*.log
 .env
+_pycache_/
